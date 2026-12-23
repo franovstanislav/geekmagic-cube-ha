@@ -1,0 +1,20 @@
+﻿{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to GeekMagic Cube",
+        "description": "Enter the IP address or hostname of your GeekMagic Cube (e.g. 192.168.1.100).",
+        "data": {
+          "host": "Host"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the device. Check host/IP and make sure the device is on the same network.",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  }
+}
