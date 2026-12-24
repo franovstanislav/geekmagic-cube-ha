@@ -1,4 +1,4 @@
-﻿"""API client for GeekMagic Cube (local HTTP)."""
+"""API client for GeekMagic Cube (local HTTP)."""
 from __future__ import annotations
 
 import asyncio
