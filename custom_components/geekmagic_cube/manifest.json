@@ -1,4 +1,4 @@
-﻿{
+{
   "domain": "geekmagic_cube",
   "name": "GeekMagic Cube",
   "codeowners": ["@franovstanislav"],
@@ -8,5 +8,5 @@
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/franovstanislav/geekmagic-cube-ha-/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "0.1.0"
 }
