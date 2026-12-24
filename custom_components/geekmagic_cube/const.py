@@ -1,4 +1,4 @@
-﻿"""Constants for GeekMagic Cube integration."""
+"""Constants for GeekMagic Cube integration."""
 
 DOMAIN = "geekmagic_cube"
 DEFAULT_NAME = "GeekMagic Cube"
