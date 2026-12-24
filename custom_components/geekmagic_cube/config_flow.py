@@ -1,4 +1,4 @@
-﻿"""Config flow for GeekMagic Cube."""
+"""Config flow for GeekMagic Cube."""
 from __future__ import annotations
 
 from typing import Any
