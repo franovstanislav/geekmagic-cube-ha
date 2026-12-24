@@ -1,4 +1,4 @@
-﻿"""Sensors for GeekMagic Cube."""
+"""Sensors for GeekMagic Cube."""
 from __future__ import annotations
 
 from dataclasses import dataclass
