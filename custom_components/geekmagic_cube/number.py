@@ -1,4 +1,4 @@
-﻿"""Number entities for GeekMagic Cube."""
+"""Number entities for GeekMagic Cube."""
 from __future__ import annotations
 
 from homeassistant.components.number import NumberEntity, NumberMode
