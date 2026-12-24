@@ -25,6 +25,8 @@ BUTTONS: tuple[GeekMagicButtonDescription, ...] = (
     GeekMagicButtonDescription(key="enter", name="Enter / Exit", icon="mdi:gesture-tap-button", action="enter"),
     GeekMagicButtonDescription(key="refresh", name="Refresh state", icon="mdi:refresh", action="refresh"),
     GeekMagicButtonDescription(key="save_brightness", name="Save brightness", icon="mdi:content-save", action="save_brightness"),
+    GeekMagicButtonDescription(key="turn_off", name="Turn off screen", icon="mdi:power-off", action="turn_off"),
+    GeekMagicButtonDescription(key="turn_on", name="Turn on screen", icon="mdi:power", action="turn_on"),
     GeekMagicButtonDescription(key="reboot", name="Reboot device", icon="mdi:restart", action="reboot"),
 )
 
@@ -64,6 +66,18 @@ class GeekMagicButton(GeekMagicEntity, ButtonEntity):
                 await self.coordinator.api.save_brightness(value)
             else:
                 await self.coordinator.api.nav_enter()
+        elif action == "turn_off":
+            raw = ((self.coordinator.data or {}).get("brightness") or {}).get("brt")
+            try:
+                current = max(0, min(100, 255 - int(raw)))
+            except (TypeError, ValueError):
+                current = None
+            if current is not None and current > 0:
+                self.coordinator.last_brightness = current
+            await self.coordinator.api.set_brightness(0)
+        elif action == "turn_on":
+            target = self.coordinator.last_brightness or 100
+            await self.coordinator.api.set_brightness(target)
         elif action == "reboot":
             await self.coordinator.api.reboot()
         elif action == "refresh":
