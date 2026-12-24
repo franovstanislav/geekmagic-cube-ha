@@ -27,6 +27,7 @@ class GeekMagicCoordinator(DataUpdateCoordinator[dict[str, Any]]):
             update_interval=timedelta(seconds=DEFAULT_SCAN_INTERVAL),
         )
         self.api = GeekMagicCubeApi(host, async_get_clientsession(hass))
+        self.last_brightness: int | None = None
 
     async def _async_update_data(self) -> dict[str, Any]:
         try:
