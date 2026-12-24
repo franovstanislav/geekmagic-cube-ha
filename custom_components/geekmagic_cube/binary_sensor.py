@@ -1,4 +1,4 @@
-﻿"""Binary sensors for GeekMagic Cube."""
+"""Binary sensors for GeekMagic Cube."""
 from __future__ import annotations
 
 from homeassistant.components.binary_sensor import BinarySensorEntity
