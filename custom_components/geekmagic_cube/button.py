@@ -24,6 +24,7 @@ BUTTONS: tuple[GeekMagicButtonDescription, ...] = (
     GeekMagicButtonDescription(key="right", name="Navigate right", icon="mdi:arrow-right-bold", action="right"),
     GeekMagicButtonDescription(key="enter", name="Enter / Exit", icon="mdi:gesture-tap-button", action="enter"),
     GeekMagicButtonDescription(key="refresh", name="Refresh state", icon="mdi:refresh", action="refresh"),
+    GeekMagicButtonDescription(key="save_brightness", name="Save brightness", icon="mdi:content-save", action="save_brightness"),
     GeekMagicButtonDescription(key="reboot", name="Reboot device", icon="mdi:restart", action="reboot"),
 )
 
@@ -53,6 +54,16 @@ class GeekMagicButton(GeekMagicEntity, ButtonEntity):
             await self.coordinator.api.nav_right()
         elif action == "enter":
             await self.coordinator.api.nav_enter()
+        elif action == "save_brightness":
+            raw = ((self.coordinator.data or {}).get("brightness") or {}).get("brt")
+            try:
+                value = max(0, min(100, 255 - int(raw)))
+            except (TypeError, ValueError):
+                value = None
+            if value is not None:
+                await self.coordinator.api.save_brightness(value)
+            else:
+                await self.coordinator.api.nav_enter()
         elif action == "reboot":
             await self.coordinator.api.reboot()
         elif action == "refresh":
