@@ -92,6 +92,12 @@ class GeekMagicCubeApi:
         b = max(0, min(100, int(brightness)))
         return await self.send_set({"brt": b})
 
+    async def save_brightness(self, brightness: int) -> str:
+        """Re-send brightness and confirm it with Enter on the cube."""
+        await self.set_brightness(brightness)
+        await asyncio.sleep(0.3)
+        return await self.nav_enter()
+
     async def set_app(self, app: int) -> str:
         return await self.send_set({"theme": int(app)})
 
