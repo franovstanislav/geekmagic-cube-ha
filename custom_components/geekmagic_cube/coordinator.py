@@ -1,4 +1,4 @@
-﻿"""Data update coordinator for GeekMagic Cube."""
+"""Data update coordinator for GeekMagic Cube."""
 from __future__ import annotations
 
 from datetime import timedelta
