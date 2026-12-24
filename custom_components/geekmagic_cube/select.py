@@ -1,4 +1,4 @@
-﻿"""Select entities for GeekMagic Cube."""
+"""Select entities for GeekMagic Cube."""
 from __future__ import annotations
 
 from homeassistant.components.select import SelectEntity
