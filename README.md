@@ -50,7 +50,7 @@ It uses the device's built-in local web API (`/set?...` and JSON status endpoint
 - Binary sensor: night mode enabled
 - Number: brightness
 - Select: screen
-- Buttons: navigate left/right, enter/exit, refresh state, reboot device
+- Buttons: navigate left/right, enter/exit, save brightness (re-send brightness + confirm on cube), refresh state, reboot device
 
 ## Automation ideas
 
