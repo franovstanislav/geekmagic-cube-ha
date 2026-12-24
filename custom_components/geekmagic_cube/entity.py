@@ -1,4 +1,4 @@
-﻿"""Shared entity helpers for GeekMagic Cube."""
+"""Shared entity helpers for GeekMagic Cube."""
 from __future__ import annotations
 
 from homeassistant.helpers.device_registry import DeviceInfo
