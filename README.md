@@ -1,4 +1,4 @@
-﻿# GeekMagic Cube (H2) for Home Assistant
+# GeekMagic Cube (H2) for Home Assistant
 
 Custom Home Assistant integration for **GeekMagic Cube Max (H2)** devices (local LAN control).
 
@@ -22,7 +22,7 @@ It uses the device's built-in local web API (`/set?...` and JSON status endpoint
 1. Push this repository to GitHub (see "Publish to GitHub" below).
 2. In Home Assistant open **HACS**.
 3. Click the 3 dots (top right) -> **Custom repositories**.
-4. Paste your repository URL (e.g. `https://github.com/YOUR_GITHUB_USERNAME/geekmagic-cube-ha`).
+4. Paste your repository URL (e.g. `https://github.com/franovstanislav/geekmagic-cube-ha`).
 5. Category: **Integration** -> **Add**.
 6. In HACS, find **GeekMagic Cube** and install it.
 7. Restart Home Assistant.
@@ -81,7 +81,7 @@ git init
 git add .
 git commit -m "Initial GeekMagic Cube HA integration"
 git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/geekmagic-cube-ha.git
+git remote add origin https://github.com/franovstanislav/geekmagic-cube-ha.git
 git push -u origin main
 ```
 
