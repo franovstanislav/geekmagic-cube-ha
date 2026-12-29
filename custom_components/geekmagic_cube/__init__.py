@@ -9,11 +9,8 @@ from .const import CONF_HOST, DOMAIN
 from .coordinator import GeekMagicCoordinator
 
 PLATFORMS: list[Platform] = [
-    Platform.SENSOR,
-    Platform.BINARY_SENSOR,
+    Platform.LIGHT,
     Platform.BUTTON,
-    Platform.NUMBER,
-    Platform.SELECT,
 ]
 
 
